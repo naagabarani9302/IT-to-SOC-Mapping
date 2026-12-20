@@ -11,7 +11,7 @@
 | Role | Analyst / attacker workstation | Target and log source |
 | Image | Official Kali Hyper-V pre-built (Gen 2) | Ubuntu Server LTS ISO (Gen 2) |
 | vCPU | 2 | 2 |
-| RAM | 1024 MB, Dynamic Memory off|
+| RAM | 1024 MB, Dynamic Memory off| Dynamic Memory Off
 | IP address | 10.10.10.10/24 | 10.10.10.20/24 |
 | Services | nmap, ssh client | OpenSSH server, UFW |
 
