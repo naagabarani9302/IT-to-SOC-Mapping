@@ -1,8 +1,8 @@
 # Lab VM Specifications and Build Notes
 
 ## Host
-- Windows [10/11] Pro, Hyper-V Manager
-- Host RAM: [X] GB
+- Windows 11 Pro, Hyper-V Manager
+- Host RAM: 15GB
 
 ## Virtual machines
 
@@ -11,8 +11,7 @@
 | Role | Analyst / attacker workstation | Target and log source |
 | Image | Official Kali Hyper-V pre-built (Gen 2) | Ubuntu Server LTS ISO (Gen 2) |
 | vCPU | 2 | 2 |
-| RAM | [X] MB, Dynamic Memory off | [X] MB, Dynamic Memory off |
-| Disk | [X] GB | 25 GB |
+| RAM | 1024 MB, Dynamic Memory off|
 | IP address | 10.10.10.10/24 | 10.10.10.20/24 |
 | Services | nmap, ssh client | OpenSSH server, UFW |
 
