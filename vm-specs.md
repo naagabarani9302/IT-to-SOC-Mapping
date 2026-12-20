@@ -32,6 +32,3 @@
 
 ## Checkpoints
 `Clean-Baseline-Week1` taken on both VMs after configuration.
-
-## Screenshots
-See `screenshots/` for evidence of each step.
