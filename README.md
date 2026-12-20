@@ -24,6 +24,9 @@ Helpdesk and IAM tasks such as password resets, account unlocks and group change
 - **Hardening:** UFW firewall allowing only SSH; OpenSSH server enabled; clean-baseline checkpoints taken on both VMs
 - **Verified:** VM-to-VM ping, `nmap -sV` showing SSH, **failed** ping to 8.8.8.8 (proves isolation), and a failed SSH login visible in the Ubuntu authentication log
 
+<img width="1128" height="650" alt="image" src="https://github.com/user-attachments/assets/38121de6-8010-4d34-ac99-b8c7364a3c2c" />
+
+
 ## Control mapping at a glance
 
 | IT / IAM task | SOC Tier-1 equivalent | NIST 800-53 Rev. 5 | NIST CSF 2.0 |
