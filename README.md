@@ -34,8 +34,6 @@ Helpdesk and IAM tasks such as password resets, account unlocks and group change
 | Adding users to groups | Detect unauthorized group membership changes | AC-2, AC-3, AC-6 | PR.AA-05, DE.CM-03 |
 | Changing user roles | Detect privilege creep and risky role changes | AC-2, AC-5, AC-6, PS-5 | PR.AA-05 |
 
-Full detail, log events, triage questions and a lab reproduction for each task are in [`mapping/it-to-soc-control-matrix.md`](mapping/it-to-soc-control-matrix.md).
-
 ## Tools
 
 Hyper-V, Kali Linux, Ubuntu Server, OpenSSH, UFW, nmap, Linux auth logs / journald, draw.io
