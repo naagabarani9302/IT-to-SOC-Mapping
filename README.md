@@ -11,7 +11,6 @@ Helpdesk and IAM tasks such as password resets, account unlocks and group change
 | Path | Contents |
 |---|---|
 | `mapping/it-to-soc-control-matrix.md` | The IT-to-SOC mapping, with NIST SP 800-53 Rev. 5 and NIST CSF 2.0 references |
-| `mapping/it-to-soc-control-matrix.csv` | Same matrix in CSV form |
 | `lab/vm-specs.md` | VM build, network configuration and verification steps |
 | `lab/network-diagram.png` | Lab topology |
 | `lab/screenshots/` | Evidence of each verification step |
