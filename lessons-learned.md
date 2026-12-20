@@ -17,7 +17,4 @@
 - **Situation:** I wanted to practise SOC investigation safely without touching production or home-network systems.
 - **Task:** Build an isolated lab and connect my IT/IAM experience to SOC controls.
 - **Action:** Built Kali and Ubuntu VMs on a Private Hyper-V switch, set static IPs, hardened SSH with UFW, verified isolation, and mapped five IAM tasks (resets, unlocks, phishing reports, group changes, role changes) to NIST controls and log evidence.
-- **Result:** A repeatable lab and a mapping showing how everyday access-management work becomes Tier-1 detection and triage, which I reuse in later SIEM projects.
-
-## Evidence
-![Ubuntu kernel panic from low memory](lab/screenshots/troubleshooting-kernel-panic-oom.png)
+- **Result:** A repeatable lab and a mapping showing how everyday access-management work becomes Tier-1 detection and triage.
